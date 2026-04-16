@@ -10,7 +10,7 @@ type TProps = {
   styleProps?: object;
   icon?: IconName;
   text?: string;
-  onClick?: Function;
+  onClick?: (event: React.MouseEvent<HTMLButtonElement>) => void;
   isDisabled?: boolean;
 };
 
@@ -30,7 +30,7 @@ export const Button: FC<TProps> = ({
       type={type}
       className={`${styles.button} ${styles[size]} ${styles[shape]} ${styles[level]}`}
       style={styleProps}
-      onClick={() => onClick ? onClick() : null}
+      onClick={() => (onClick ? onClick() : null)}
       disabled={isDisabled}
     >
       {icon ? <Icon name={icon}></Icon> : null}

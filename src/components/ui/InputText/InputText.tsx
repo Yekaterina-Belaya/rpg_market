@@ -1,34 +1,26 @@
-import {
-  ChangeEvent,
-  FC,
-  InputHTMLAttributes,
-  useId,
-  useState,
-} from 'react';
-import Icon from '../Icon/Icon';
+import { ChangeEvent, FC, InputHTMLAttributes, useId, useState } from 'react';
+import Icon, { IconName } from '../Icon/Icon';
 import styles from './InputText.module.scss';
 
 type TProps = InputHTMLAttributes<HTMLInputElement> & {
-  type: 'text' | 'password';
+  type: 'text' | 'number' | 'password';
   label?: string;
-  icon?: string;
+  icon?: IconName;
   clearable?: boolean;
 };
 
-export const InputText: FC<TProps> = (
-  {
-    label,
-    className = '',
-    id,
-    type,
-    clearable,
-    icon,
-    onChange,
-    value,
-    name,
-    ...props
-  }
-) => {
+const InputText: FC<TProps> = ({
+  label,
+  className = '',
+  id,
+  type,
+  clearable,
+  icon,
+  onChange,
+  value,
+  name,
+  ...props
+}) => {
   const [isVisible, setVisible] = useState(false);
   const generatedId = useId();
   const inputId = id || generatedId;
@@ -81,5 +73,4 @@ export const InputText: FC<TProps> = (
     </div>
   );
 };
-
-InputText.displayName = 'InputText';
+export default InputText;

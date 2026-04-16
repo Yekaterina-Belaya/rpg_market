@@ -1,0 +1,29 @@
+// Контейнер
+.toggleContainer {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+// Сам toggle
+.toggle {
+  position: relative;
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  user-select: none;
+  background-color: #007bff;
+  border-radius: 100%;
+  transition: all ease-in-out 0.3s;
+}
+
+// Состояния
+.active {
+  transform: translateX(24px);
+}
+
+// Варианты
+.primary .toggleInput:checked + .toggleSlider {
+  background-color: #007bff;
+}

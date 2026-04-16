@@ -3,7 +3,7 @@ import Icon from '../Icon/Icon';
 import styles from './InputSearch.module.scss';
 
 type TProps = {
-  onSearchChange: Function;
+  onSearchChange: (value: string) => void;
   value: string;
 };
 

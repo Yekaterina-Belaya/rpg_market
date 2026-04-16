@@ -19,7 +19,7 @@ import { ProgressBar } from '@/components/ui/ProgressBar/ProgressBar';
 import { useProducts } from '@/hooks/useProducts';
 import { TProduct } from '@/types/home';
 import { useAddProduct } from '@/hooks/useAddProduct';
-import { InputText } from '@/components/ui/InputText/InputText';
+import InputText from '@/components/ui/InputText/InputText';
 
 type TFormInput = {
   title: string;

@@ -2,6 +2,7 @@ import { createBrowserRouter } from 'react-router-dom';
 import { HomePage } from '../pages/home/HomePage';
 import { LoginPage } from '../pages/login/LoginPage';
 import { RequireAuth } from '../providers/RequireAuth';
+import { DevPage } from '@/pages/dev/DevPage';
 
 export const router = createBrowserRouter([
   {
@@ -10,12 +11,16 @@ export const router = createBrowserRouter([
   },
   {
     path: '/',
-    element: <RequireAuth/>,
+    element: <RequireAuth />,
     children: [
       {
         index: true,
-        element: <HomePage />
-      }
+        element: <HomePage />,
+      },
+      {
+        path: '/dev',
+        element: <DevPage />,
+      },
     ],
   },
 ]);
