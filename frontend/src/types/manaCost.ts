@@ -1,0 +1,1 @@
+export type TManaCost = 'low' | 'medium' | null;

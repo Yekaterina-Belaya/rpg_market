@@ -1,0 +1,1 @@
+export type TGuildType = 'warrior' | 'mage' | 'priest' | 'necromancer'
